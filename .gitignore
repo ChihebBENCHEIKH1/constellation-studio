@@ -1,3 +1,5 @@
 node_modules/
 dist/
 HANDOVER-*.md
+test-results/
+playwright-report/
