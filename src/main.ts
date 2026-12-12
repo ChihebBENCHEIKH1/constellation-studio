@@ -1,13 +1,13 @@
-import "./style.css";
+import "./styles/main.css";
 import {
   collections,
-  initialNotes,
   linkedTitles,
   validateNotes,
   type Collection,
   type Note,
-} from "./data";
-import { Atlas } from "./graph";
+} from "./domain/notes";
+import { Atlas } from "./visualization/atlas";
+import { initialNotes } from "./content/starter-notes";
 
 const STORAGE = "constellation.v1";
 const TIMER = "constellation.focus.v1";

@@ -1,4 +1,4 @@
-import { collections, linkedTitles, type Note } from "./data";
+import { collections, linkedTitles, type Note } from "../domain/notes";
 type Point = { x: number; y: number };
 export class Atlas {
   private canvas: HTMLCanvasElement;
